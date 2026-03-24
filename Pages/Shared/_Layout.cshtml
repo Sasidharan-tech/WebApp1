@@ -1,0 +1,66 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"]</title>
+    <link rel="icon" type="image/jpeg" href="~/images/profile.jpg" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Fira+Code:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+</head>
+<body>
+
+    <!-- ========== CUSTOM CURSOR ========== -->
+    <div id="cursor-scope"></div>
+
+    <!-- ========== PAGE LOADER ========== -->
+    <div id="page-loader">
+        <div class="loader-inner">
+            <div class="loader-logo"><span class="bracket">[</span>SASIDHARAN<span class="bracket">]</span></div>
+            <div class="loader-bar-wrap">
+                <div class="loader-bar"><div class="loader-fill"></div></div>
+                <span class="loader-pct" id="loader-pct">0%</span>
+            </div>
+            <p class="loader-status" id="loader-status">Initializing system...</p>
+            <pre class="loader-ascii">
+ ███████╗██╗   ██╗███████╗
+ ██╔════╝╚██╗ ██╔╝██╔════╝
+ ███████╗ ╚████╔╝ ███████╗
+ ╚════██║  ╚██╔╝  ╚════██║
+ ███████║   ██║   ███████║
+ ╚══════╝   ╚═╝   ╚══════╝</pre>
+        </div>
+    </div>
+
+    <canvas id="matrix-canvas"></canvas>
+    <canvas id="particles-canvas"></canvas>
+
+    <header>
+        <nav class="hacker-nav">
+            <a class="nav-logo" asp-area="" asp-page="/Index"><span class="bracket">[</span>SASIDHARAN<span class="bracket">]</span></a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">&#9776;</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">./about</a></li>
+                <li><a href="#skills">./skills</a></li>
+                <li><a href="#experience">./experience</a></li>
+                <li><a href="#projects">./projects</a></li>
+                <li><a href="#certifications">./certs</a></li>
+                <li><a href="#contact">./contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        @RenderBody()
+    </main>
+
+    <footer class="hacker-footer">
+        <p><span class="prompt">root&#64;portfolio:~$</span> echo "&copy; 2026 Sasidharan M — Built with ASP.NET Core &amp; ❤"</p>
+    </footer>
+
+    <script src="~/js/hacker.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

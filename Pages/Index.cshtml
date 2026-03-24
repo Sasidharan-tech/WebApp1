@@ -1,0 +1,536 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Sasidharan M | CS Portfolio";
+}
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="hero-greeting"><span class="prompt">root&#64;universe:~$</span> whoami</p>
+        <h1 class="hero-name glitch" data-text="SASIDHARAN M">SASIDHARAN M</h1>
+        <p class="hero-role"><span id="typewriter"></span><span class="cursor">_</span></p>
+        <p class="hero-desc">
+            // M.Sc. Computer Science &#64;&#64; Periyar University, Salem<br/>
+            // Full Stack Developer &amp; Python Enthusiast
+        </p>
+        <div class="hero-btns">
+            <a href="#projects" class="btn-hack">./view_projects</a>
+            <a href="#contact" class="btn-hack btn-outline">./contact_me</a>
+        </div>
+    </div>
+    <div class="hero-ascii">
+        <pre>
+ ███████╗ █████╗ ███████╗██╗
+ ██╔════╝██╔══██╗██╔════╝██║
+ ███████╗███████║███████╗██║
+ ╚════██║██╔══██║╚════██║██║
+ ███████║██║  ██║███████║██║
+ ╚══════╝╚═╝  ╚═╝╚══════╝╚═╝
+        </pre>
+    </div>
+</section>
+
+
+<!-- ========== ABOUT ========== -->
+<section class="section" id="about">
+    <div class="section-header">
+        <span class="prompt">$</span> cat <span class="hl">about.txt</span>
+        <div class="sep-line"></div>
+    </div>
+    <div class="about-grid">
+        <div class="about-terminal">
+            <div class="terminal-bar">
+                <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                <span class="terminal-title">sasidharan&#64;kali: ~/about</span>
+            </div>
+            <div class="terminal-body">
+                <p><span class="prompt">$</span> <span class="cmd">name</span>     <span class="val">= "Sasidharan M"</span></p>
+                <p><span class="prompt">$</span> <span class="cmd">degree</span>   <span class="val">= "M.Sc. Computer Science"</span></p>
+                <p><span class="prompt">$</span> <span class="cmd">status</span>   <span class="val">= "Pursuing (2024 – 2026)"</span></p>
+                <p><span class="prompt">$</span> <span class="cmd">university</span> <span class="val">= "Periyar University, Salem"</span></p>
+                <p><span class="prompt">$</span> <span class="cmd">location</span> <span class="val">= "Mettur, Salem, India"</span></p>
+                <p><span class="prompt">$</span> <span class="cmd">languages</span> <span class="val">= ["Tamil", "English", "Japanese (Beginner)"]</span></p>
+                <p><span class="prompt">$</span> <span class="cmd">hobbies</span>  <span class="val">= ["Chess", "Badminton", "Gaming"]</span></p>
+                <p><span class="prompt">$</span> <span class="cmd">open_to</span>  <span class="val">= "Full Stack &amp; Python Roles"</span></p>
+                <p class="blink-line"><span class="prompt">$</span> <span class="cursor">▌</span></p>
+            </div>
+        </div>
+        <div class="about-text">
+            <div class="profile-photo-wrap">
+                <div class="profile-photo-frame">
+                    <div class="scan-line"></div>
+                    <img src="~/images/profile.jpg" alt="Sasidharan M" class="profile-photo" />
+                    <div class="photo-corner tl"></div>
+                    <div class="photo-corner tr"></div>
+                    <div class="photo-corner bl"></div>
+                    <div class="photo-corner br"></div>
+                </div>
+                <p class="photo-label"><span class="prompt">></span> sasidharan_m.jpg <span class="text-dim">[VERIFIED]</span></p>
+            </div>
+            <h3>&gt; About Me</h3>
+            <p>I'm an enthusiastic Computer Science postgraduate student at Periyar University with internship and freelance experience in web development. I have hands-on knowledge of both frontend and backend technologies, cloud basics, and database-driven applications.</p>
+            <p>Quick learner with strong problem-solving skills and a keen interest in Full Stack and Python development. I enjoy building real-world apps and shipping things that work.</p>
+            <div class="stats-row">
+                <div class="stat"><span class="stat-num">2+</span><span class="stat-label">Experiences</span></div>
+                <div class="stat"><span class="stat-num">3+</span><span class="stat-label">Certifications</span></div>
+                <div class="stat"><span class="stat-num">10+</span><span class="stat-label">Technologies</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== SKILLS ========== -->
+<section class="section" id="skills">
+    <div class="section-header">
+        <span class="prompt">$</span> ls <span class="hl">skills/</span>
+        <div class="sep-line"></div>
+    </div>
+    <div class="skills-categories">
+
+        <!-- Languages -->
+        <div class="skill-group">
+            <h3 class="skill-group-title"><span class="prompt">&gt;</span> Languages</h3>
+            <div class="skill-chips">
+                <div class="skill-chip">
+                    <i class="devicon-python-plain colored"></i>
+                    <span>Python</span>
+                </div>
+                <div class="skill-chip">
+                    <i class="devicon-javascript-plain colored"></i>
+                    <span>JavaScript</span>
+                </div>
+                <div class="skill-chip">
+                    <i class="devicon-java-plain colored"></i>
+                    <span>Java</span>
+                </div>
+                <div class="skill-chip">
+                    <i class="devicon-bash-plain"></i>
+                    <span>Bash</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Frameworks & Libraries -->
+        <div class="skill-group">
+            <h3 class="skill-group-title"><span class="prompt">&gt;</span> Frameworks &amp; Libraries</h3>
+            <div class="skill-chips">
+                <div class="skill-chip">
+                    <i class="devicon-flask-original"></i>
+                    <span>Flask</span>
+                </div>
+                <div class="skill-chip">
+                    <i class="devicon-fastapi-plain colored"></i>
+                    <span>FastAPI</span>
+                </div>
+                <div class="skill-chip">
+                    <i class="devicon-react-original colored"></i>
+                    <span>React.js</span>
+                </div>
+                <div class="skill-chip">
+                    <i class="devicon-nodejs-plain colored"></i>
+                    <span>Node.js</span>
+                </div>
+                <div class="skill-chip">
+                    <i class="devicon-express-original"></i>
+                    <span>Express</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- AI / Machine Learning -->
+        <div class="skill-group">
+            <h3 class="skill-group-title"><span class="prompt">&gt;</span> AI / Machine Learning</h3>
+            <div class="skill-chips">
+                <div class="skill-chip">
+                    <i class="devicon-tensorflow-original colored"></i>
+                    <span>TensorFlow</span>
+                </div>
+                <div class="skill-chip">
+                    <i class="devicon-opencv-plain colored"></i>
+                    <span>OpenCV</span>
+                </div>
+                <div class="skill-chip">
+                    <i class="devicon-numpy-plain colored"></i>
+                    <span>NumPy</span>
+                </div>
+                <div class="skill-chip">
+                    <span class="skill-chip-icon-text">SK</span>
+                    <span>Scikit-learn</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Databases -->
+        <div class="skill-group">
+            <h3 class="skill-group-title"><span class="prompt">&gt;</span> Databases</h3>
+            <div class="skill-chips">
+                <div class="skill-chip">
+                    <i class="devicon-mongodb-plain colored"></i>
+                    <span>MongoDB</span>
+                </div>
+                <div class="skill-chip">
+                    <i class="devicon-postgresql-plain colored"></i>
+                    <span>PostgreSQL</span>
+                </div>
+                <div class="skill-chip">
+                    <i class="devicon-mysql-plain colored"></i>
+                    <span>MySQL</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Security Tools -->
+        <div class="skill-group">
+            <h3 class="skill-group-title"><span class="prompt">&gt;</span> Security Tools</h3>
+            <div class="skill-chips">
+                <div class="skill-chip">
+                    <span class="skill-chip-icon-text">NM</span>
+                    <span>Nmap</span>
+                </div>
+                <div class="skill-chip">
+                    <span class="skill-chip-icon-text">NK</span>
+                    <span>Nikto</span>
+                </div>
+                <div class="skill-chip">
+                    <span class="skill-chip-icon-text">WP</span>
+                    <span>Wapiti</span>
+                </div>
+                <div class="skill-chip">
+                    <span class="skill-chip-icon-text">NC</span>
+                    <span>Nuclei</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tools & Platforms -->
+        <div class="skill-group">
+            <h3 class="skill-group-title"><span class="prompt">&gt;</span> Tools &amp; Platforms</h3>
+            <div class="skill-chips">
+                <div class="skill-chip">
+                    <i class="devicon-git-plain colored"></i>
+                    <span>Git</span>
+                </div>
+                <div class="skill-chip">
+                    <i class="devicon-github-original"></i>
+                    <span>GitHub</span>
+                </div>
+                <div class="skill-chip">
+                    <i class="devicon-linux-plain"></i>
+                    <span>Linux</span>
+                </div>
+                <div class="skill-chip">
+                    <i class="devicon-amazonwebservices-original colored"></i>
+                    <span>AWS</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ========== EXPERIENCE ========== -->
+<section class="section" id="experience">
+    <div class="section-header">
+        <span class="prompt">$</span> cat <span class="hl">experience.log</span>
+        <div class="sep-line"></div>
+    </div>
+    <div class="exp-timeline">
+        <div class="exp-card">
+            <div class="exp-left">
+                <span class="exp-badge">[INTERN]</span>
+                <div class="exp-line"></div>
+            </div>
+            <div class="exp-body">
+                <div class="exp-header">
+                    <h3 class="exp-title">Full Stack Development Intern</h3>
+                    <span class="exp-date">Jan 2025 – Mar 2025</span>
+                </div>
+                <p class="exp-company">Artifai Tech &nbsp;|&nbsp; Remote (Virtual Internship)</p>
+                <ul class="exp-points">
+                    <li>Collaborated with a UI/UX designer to improve front-end design and user experience.</li>
+                    <li>Built a MERN stack To-Do List application with full CRUD functionality and mobile-friendly design.</li>
+                    <li>Deployed applications on AWS and maintained cloud databases.</li>
+                </ul>
+                <div class="exp-tags">
+                    <span class="tag">React.js</span><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">Express</span><span class="tag">AWS</span>
+                </div>
+            </div>
+        </div>
+        <div class="exp-card">
+            <div class="exp-left">
+                <span class="exp-badge">[FREELANCE]</span>
+                <div class="exp-line"></div>
+            </div>
+            <div class="exp-body">
+                <div class="exp-header">
+                    <h3 class="exp-title">Freelance Web Developer</h3>
+                    <span class="exp-date">Jan 2024 – Mar 2024</span>
+                </div>
+                <p class="exp-company">Self-Employed &nbsp;|&nbsp; Remote</p>
+                <ul class="exp-points">
+                    <li>Developed "Book Haven" — a community website for book lovers using Flask and PostgreSQL.</li>
+                    <li>Built and maintained responsive websites for small businesses.</li>
+                    <li>Integrated GitHub version control and deployed via GitHub Pages and Heroku.</li>
+                </ul>
+                <div class="exp-tags">
+                    <span class="tag">Flask</span><span class="tag">PostgreSQL</span><span class="tag">Python</span><span class="tag">Heroku</span><span class="tag">GitHub Pages</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== PROJECTS ========== -->
+<section class="section" id="projects">
+    <div class="section-header">
+        <span class="prompt">$</span> ls <span class="hl">projects/</span>
+        <div class="sep-line"></div>
+    </div>
+    <div class="projects-grid">
+
+        <div class="project-card">
+            <div class="project-card-header">
+                <span class="proj-type">[AI / CV]</span>
+                <div class="proj-dots"><span></span><span></span><span></span></div>
+            </div>
+            <h3 class="proj-title">VisionTagger</h3>
+            <p class="proj-desc">AI-powered image tagging system that automatically detects objects and assigns relevant tags using deep learning. Makes image organization and search effortless.</p>
+            <div class="proj-tags"><span class="tag">Python</span><span class="tag">TensorFlow</span><span class="tag">OpenCV</span><span class="tag">NumPy</span></div>
+            <div class="proj-links">
+                <a href="https://github.com/Sasidharan-tech/VisionTagger" target="_blank" class="proj-link">[view_code]</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-card-header">
+                <span class="proj-type">[FULLSTACK]</span>
+                <div class="proj-dots"><span></span><span></span><span></span></div>
+            </div>
+            <h3 class="proj-title">Beyond78 Intern Web</h3>
+            <p class="proj-desc">Full-stack internship project using the MERN stack. Responsive UI, RESTful backend APIs, database integration, and cloud deployment on AWS.</p>
+            <div class="proj-tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MongoDB</span><span class="tag">AWS</span></div>
+            <div class="proj-links">
+                <a href="https://github.com/Sasidharan-tech/Beyond78_Intern_web" target="_blank" class="proj-link">[view_code]</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-card-header">
+                <span class="proj-type">[SECURITY]</span>
+                <div class="proj-dots"><span></span><span></span><span></span></div>
+            </div>
+            <h3 class="proj-title">Vulnerability Scanner</h3>
+            <p class="proj-desc">Web security tool that scans sites for SQLi, XSS, and misconfigurations. Built for basic penetration testing and automated security analysis.</p>
+            <div class="proj-tags"><span class="tag">Python</span><span class="tag">Wapiti</span><span class="tag">Nikto</span><span class="tag">Nuclei</span><span class="tag">Web Security</span></div>
+            <div class="proj-links">
+                <a href="https://github.com/Sasidharan-tech/Vulnerability_Scanner" target="_blank" class="proj-link">[view_code]</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-card-header">
+                <span class="proj-type">[BLOCKCHAIN]</span>
+                <div class="proj-dots"><span></span><span></span><span></span></div>
+            </div>
+            <h3 class="proj-title">Blockchain Certificate System</h3>
+            <p class="proj-desc">Decentralized platform for issuing and verifying digital certificates. Prevents forgery by anchoring verification data on a blockchain network.</p>
+            <div class="proj-tags"><span class="tag">Solidity</span><span class="tag">Web3.js</span><span class="tag">Node.js</span><span class="tag">Blockchain</span></div>
+            <div class="proj-links">
+                <a href="https://github.com/Sasidharan-tech/Blockchain_Certificate_Systems" target="_blank" class="proj-link">[view_code]</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-card-header">
+                <span class="proj-type">[NETWORKING]</span>
+                <div class="proj-dots"><span></span><span></span><span></span></div>
+            </div>
+            <h3 class="proj-title">Local Network with Nmap</h3>
+            <p class="proj-desc">Network analysis tool that scans local networks to detect connected devices, open ports, and running services for security auditing and monitoring.</p>
+            <div class="proj-tags"><span class="tag">Python</span><span class="tag">Nmap</span><span class="tag">Networking</span><span class="tag">Linux</span></div>
+            <div class="proj-links">
+                <a href="https://github.com/Sasidharan-tech/Local-Network-With-Nmap" target="_blank" class="proj-link">[view_code]</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-card-header">
+                <span class="proj-type">[WEB APP]</span>
+                <div class="proj-dots"><span></span><span></span><span></span></div>
+            </div>
+            <h3 class="proj-title">NearChat</h3>
+            <p class="proj-desc">Local network chat app that lets users on the same network message each other instantly — no internet required. Built on socket programming.</p>
+            <div class="proj-tags"><span class="tag">Python</span><span class="tag">Sockets</span><span class="tag">Flask</span><span class="tag">JavaScript</span></div>
+            <div class="proj-links">
+                <a href="https://github.com/Sasidharan-tech/NearChat" target="_blank" class="proj-link">[view_code]</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-card-header">
+                <span class="proj-type">[E-COMMERCE]</span>
+                <div class="proj-dots"><span></span><span></span><span></span></div>
+            </div>
+            <h3 class="proj-title">NexCart</h3>
+            <p class="proj-desc">Modern e-commerce web app with product browsing, cart management, and order handling — fully responsive shopping interface built with MERN.</p>
+            <div class="proj-tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MongoDB</span></div>
+            <div class="proj-links">
+                <a href="https://github.com/Sasidharan-tech/nexcart" target="_blank" class="proj-link">[view_code]</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-card-header">
+                <span class="proj-type">[DEEP LEARNING]</span>
+                <div class="proj-dots"><span></span><span></span><span></span></div>
+            </div>
+            <h3 class="proj-title">Digit Recognizer — ArttifAI</h3>
+            <p class="proj-desc">Deep learning app that classifies handwritten digits using neural networks trained on image datasets. Showcases image classification with Keras and TensorFlow.</p>
+            <div class="proj-tags"><span class="tag">Python</span><span class="tag">TensorFlow</span><span class="tag">Keras</span><span class="tag">NumPy</span></div>
+            <div class="proj-links">
+                <a href="https://github.com/Sasidharan-tech/deep-learning-digit-recognizer-arttifai" target="_blank" class="proj-link">[view_code]</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-card-header">
+                <span class="proj-type">[COMPUTER VISION]</span>
+                <div class="proj-dots"><span></span><span></span><span></span></div>
+            </div>
+            <h3 class="proj-title">Virtual Mouse — Hand Gestures</h3>
+            <p class="proj-desc">Controls the mouse cursor entirely via hand gestures detected from a webcam in real-time. No hardware required beyond a standard camera.</p>
+            <div class="proj-tags"><span class="tag">Python</span><span class="tag">OpenCV</span><span class="tag">MediaPipe</span><span class="tag">PyAutoGUI</span></div>
+            <div class="proj-links">
+                <a href="https://github.com/Sasidharan-tech/Virtual-Mouse" target="_blank" class="proj-link">[view_code]</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-card-header">
+                <span class="proj-type">[FULLSTACK]</span>
+                <div class="proj-dots"><span></span><span></span><span></span></div>
+            </div>
+            <h3 class="proj-title">MERN To-Do App</h3>
+            <p class="proj-desc">A full-featured To-Do List application built with the MERN stack during an internship. Includes CRUD operations, mobile-friendly responsive design, and cloud deployment on AWS.</p>
+            <div class="proj-tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">Express</span><span class="tag">AWS</span></div>
+            <div class="proj-links">
+                <a href="#" class="proj-link">[view_code]</a>
+                <a href="#" class="proj-link">[live_demo]</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-card-header">
+                <span class="proj-type">[WEB APP]</span>
+                <div class="proj-dots"><span></span><span></span><span></span></div>
+            </div>
+            <h3 class="proj-title">Book Haven</h3>
+            <p class="proj-desc">A community website for book lovers built with Flask and PostgreSQL. Features user accounts, book listings, reviews, and a fully responsive design deployed on Heroku.</p>
+            <div class="proj-tags"><span class="tag">Flask</span><span class="tag">PostgreSQL</span><span class="tag">Python</span><span class="tag">Heroku</span></div>
+            <div class="proj-links">
+                <a href="#" class="proj-link">[view_code]</a>
+                <a href="#" class="proj-link">[live_demo]</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-card-header">
+                <span class="proj-type">[PORTFOLIO]</span>
+                <div class="proj-dots"><span></span><span></span><span></span></div>
+            </div>
+            <h3 class="proj-title">Hacker Portfolio</h3>
+            <p class="proj-desc">This very portfolio — a hacker-themed personal site built with ASP.NET Core Razor Pages, featuring matrix rain, glitch effects, typewriter animations, and a terminal UI.</p>
+            <div class="proj-tags"><span class="tag">C#</span><span class="tag">ASP.NET</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+            <div class="proj-links">
+                <a href="https://github.com/Sasidharan-tech" target="_blank" class="proj-link">[view_code]</a>
+                <a href="http://www.sasidharan.tech" target="_blank" class="proj-link">[live_demo]</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ========== CERTIFICATIONS ========== -->
+<section class="section" id="certifications">
+    <div class="section-header">
+        <span class="prompt">$</span> ls <span class="hl">certifications/</span>
+        <div class="sep-line"></div>
+    </div>
+    <div class="certs-grid">
+        <div class="cert-card">
+            <div class="cert-icon">[✓]</div>
+            <div class="cert-body">
+                <h3 class="cert-title">The Joy of Computing using Python</h3>
+                <p class="cert-org">Indian Institute of Technology (IIT) Madras</p>
+                <p class="cert-meta">NPTEL Online Certification &nbsp;|&nbsp; Jan – Apr 2025</p>
+                <div class="cert-score">Score: <span class="score-val">64%</span></div>
+            </div>
+        </div>
+        <div class="cert-card">
+            <div class="cert-icon">[✓]</div>
+            <div class="cert-body">
+                <h3 class="cert-title">Full Stack Development Internship</h3>
+                <p class="cert-org">Artifai Tech</p>
+                <p class="cert-meta">May 26 – June 2, 2025 &nbsp;|&nbsp; 7-Day Intensive</p>
+                <div class="cert-score">Status: <span class="score-val">Completed</span></div>
+            </div>
+        </div>
+        <div class="cert-card">
+            <div class="cert-icon">[✓]</div>
+            <div class="cert-body">
+                <h3 class="cert-title">Hands-On Training in Internet of Things (IoT)</h3>
+                <p class="cert-org">Periyar University</p>
+                <p class="cert-meta">September 6, 2024 &nbsp;|&nbsp; One-Day Training</p>
+                <div class="cert-score">Status: <span class="score-val">Completed</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section class="section" id="contact">
+    <div class="section-header">
+        <span class="prompt">$</span> ./contact <span class="hl">--init</span>
+        <div class="sep-line"></div>
+    </div>
+    <div class="contact-wrap">
+        <div class="contact-info">
+            <h3>&gt; Get In Touch</h3>
+            <p>I'm always open to new opportunities, collaborations, or just a good chat about tech. Feel free to reach out!</p>
+            <div class="contact-links">
+                <a href="mailto:sasidharan.m2004&#64;gmail.com" class="contact-item">
+                    <span class="contact-icon">[&#9993;]</span> sasidharan.m2004&#64;gmail.com
+                </a>
+                <a href="tel:+916382379827" class="contact-item">
+                    <span class="contact-icon">[&#9742;]</span> (+91) 6382379827
+                </a>
+                <a href="http://www.sasidharan.tech" target="_blank" class="contact-item">
+                    <span class="contact-icon">[&#9670;]</span> www.sasidharan.tech
+                </a>
+                <a href="https://github.com/" target="_blank" class="contact-item">
+                    <span class="contact-icon">[&#9733;]</span> github.com/sasidharan
+                </a>
+                <div class="contact-item no-link">
+                    <span class="contact-icon">[&#9873;]</span> Mettur, Salem, Tamil Nadu, India
+                </div>
+            </div>
+        </div>
+        <form class="contact-form" onsubmit="sendMessage(event)">
+            <div class="form-group">
+                <label>&gt; name<span class="required">*</span></label>
+                <input type="text" placeholder="enter your name..." required />
+            </div>
+            <div class="form-group">
+                <label>&gt; email<span class="required">*</span></label>
+                <input type="email" placeholder="enter your email..." required />
+            </div>
+            <div class="form-group">
+                <label>&gt; message<span class="required">*</span></label>
+                <textarea rows="5" placeholder="type your message..." required></textarea>
+            </div>
+            <button type="submit" class="btn-hack">./send_message</button>
+            <p id="form-status" class="form-status"></p>
+        </form>
+    </div>
+</section>

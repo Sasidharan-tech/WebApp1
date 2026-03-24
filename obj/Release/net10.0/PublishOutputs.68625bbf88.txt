@@ -1,0 +1,7 @@
+C:\Users\sasid\Desktop\ASP-NET\WebApp1\publish\WebApp1.exe
+C:\Users\sasid\Desktop\ASP-NET\WebApp1\publish\appsettings.Development.json
+C:\Users\sasid\Desktop\ASP-NET\WebApp1\publish\appsettings.json
+C:\Users\sasid\Desktop\ASP-NET\WebApp1\publish\WebApp1.dll
+C:\Users\sasid\Desktop\ASP-NET\WebApp1\publish\WebApp1.deps.json
+C:\Users\sasid\Desktop\ASP-NET\WebApp1\publish\WebApp1.runtimeconfig.json
+C:\Users\sasid\Desktop\ASP-NET\WebApp1\publish\WebApp1.pdb
